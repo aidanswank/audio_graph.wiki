@@ -37,8 +37,8 @@ created `std::map<int,int>` that connect the gui pins ids to the audio engine id
 ## jan 17 2023
 inside the audio callback other modules can be accessed through the slot index<br>
 `if(input_ids[ slot ]) {`
-`xmodule* m = (xmodule*)graph.xmodules[ input_ids[ slot ]``
-`}`<br>
+   `xmodule* m = (xmodule*)graph.xmodules[ input_ids[ slot ]`
+`}`
 [commit](https://github.com/aidanswank/audio_graph/commit/311e94ff1cb21790acffd37a2b36c27a39a53bcc)
 
 ### july 28 2023
