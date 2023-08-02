@@ -72,7 +72,7 @@ hardcoding patches patch for debugging sequencer playback so I doesnt need to be
 A video of me using envelopes to modulate oscillator frequency and using envelopes to make a pseudo side-chain like effects with amplitude modulation using the "multiply" modules. The envelopes are triggered with my sequencer part of the program
 
 ## may 3 2023
-[commit](https://drive.google.com/file/d/1wkSLUGl0m8ed6yLyF03O8Fa89_jAOtF_/view)<br>
+[video](https://drive.google.com/file/d/1wkSLUGl0m8ed6yLyF03O8Fa89_jAOtF_/view?usp=sharing)
 simple fm, white noise LFOs, distortion, mixer routing patch<br>
 this was played at emct exhibition<br>
 
