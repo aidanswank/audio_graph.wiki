@@ -41,10 +41,23 @@ inside the audio callback other modules can be accessed through the slot index<b
 `}`
 [commit](https://github.com/aidanswank/audio_graph/commit/311e94ff1cb21790acffd37a2b36c27a39a53bcc)
 
-### july 28 2023
+## jan 24 2023
+connecting multiple cables to the same pin "slot". Its represented as a vector of vectors and all my code interacting with it, and checking for [0][0]=-1 isnt ideal<br>
+[commit](https://github.com/aidanswank/audio_graph/commit/01ed998a3fea2fcff1ca7ae9d81b2383f3b7f5e5)
+
+## jan 25 2023
+[commit](https://github.com/aidanswank/audio_graph/commit/04f79060b4efdd8ca7a930d7598965acbd857ed0)<br>
+`void audio_settings_gui(audio_interface* interface)` function that takes in the audio interface pointer<br>
+gui callbacks and drawing are all handled in this function<br>
+
+## feb 12 2023
+[commit](https://github.com/aidanswank/audio_graph/commit/3d1264b9d4058a4de8fda1eae24d969c281659af)<br>
+Piano roll sequencer with patcher module. playback at this time doesnt work correctly<br>
+
+## july 28 2023
 [video link](https://drive.google.com/file/d/1w7B8os2IUuYMqV41MlytJXIOUTtWIEZb/preview)<br>
 A video of me using envelopes to modulate oscillator frequency and using envelopes to make a pseudo side-chain like effects with amplitude modulation using the "multiply" modules. The envelopes are triggered with my sequencer part of the program
 
-### aug 1 2023
+## aug 1 2023
 [video link](https://drive.google.com/file/d/1oisWz5ofnxOgqD0MoJf3Gt2fYfQPJ8qx/view?usp=sharing)<br>
 playing with delays, feedback and filters
