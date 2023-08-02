@@ -43,7 +43,7 @@ inside the audio callback other modules can be accessed through the slot index<b
 
 ## jan 24 2023
 connecting multiple cables to the same pin "slot". Its represented as a vector of vectors and all my code interacting with it, and checking for [0][0]=-1 isnt ideal<br>
-[commit](https://github.com/aidanswank/audio_graph/commit/01ed998a3fea2fcff1ca7ae9d81b2383f3b7f5e5)
+[commit](https://github.com/aidanswank/audio_graph/commit/01ed998a3fea2fcff1ca7ae9d81b2383f3b7f5e5)<br>
 
 ## jan 25 2023
 [commit](https://github.com/aidanswank/audio_graph/commit/04f79060b4efdd8ca7a930d7598965acbd857ed0)<br>
