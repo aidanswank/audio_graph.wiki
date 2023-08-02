@@ -56,6 +56,7 @@ Piano roll sequencer with patcher module. playback at this time doesnt work corr
 
 ## feb 13 2023
 hardcoding patches patch for debugging sequencer playback so I doesnt need to be created each time<br>
+[commit](https://github.com/aidanswank/audio_graph/commit/3997caffafbf825180c0e14aefbba4eaee3d2e33)
 
 `xmodule* midi_seq = module_midi_sequencer__create(graph);`<br>
 `graph.xmodules.push_back( midi_seq );`<br>
