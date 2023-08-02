@@ -17,9 +17,9 @@ then we attach
 `}`
 
 the function must be compiled as a .mm object c++ file
-`void* getNSView(NSWindow* nsWindow)
-{
-    return (__bridge void*)([nsWindow contentView]);
+`void* getNSView(NSWindow* nsWindow)  
+{. 
+    return (__bridge void*)([nsWindow contentView]);  
 }`
 
 the vst3 sdk is not included in the repo<br>
