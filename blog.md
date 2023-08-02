@@ -54,6 +54,18 @@ gui callbacks and drawing are all handled in this function<br>
 [commit](https://github.com/aidanswank/audio_graph/commit/3d1264b9d4058a4de8fda1eae24d969c281659af)<br>
 Piano roll sequencer with patcher module. playback at this time doesnt work correctly<br>
 
+## feb 13 2023
+hardcoding patches patch for debugging sequencer playback so I doesnt need to be created each time
+
+`xmodule* midi_seq = module_midi_sequencer__create(graph);``<br>
+`graph.xmodules.push_back( midi_seq );`<br>
+
+`xmodule* vst3_inst = module_vst3_instrument__create(graph);`<br>
+`graph.xmodules.push_back( vst3_inst );`<br>
+
+`link_module(1, 2, &graph); // midi seq to vst`<br>
+`link_module(3, 0, &graph); // vst to output`<br>
+
 ## july 28 2023
 [video link](https://drive.google.com/file/d/1w7B8os2IUuYMqV41MlytJXIOUTtWIEZb/preview)<br>
 A video of me using envelopes to modulate oscillator frequency and using envelopes to make a pseudo side-chain like effects with amplitude modulation using the "multiply" modules. The envelopes are triggered with my sequencer part of the program
