@@ -68,13 +68,19 @@ hardcoding patches patch for debugging sequencer playback so I doesnt need to be
 `link_module(3, 0, &graph); // vst to output`<br>
 
 ## july 28 2023
-[video link](https://drive.google.com/file/d/1w7B8os2IUuYMqV41MlytJXIOUTtWIEZb/preview)<br>
+[video link](https://drive.google.com/file/d/1w7B8os2IUuYMqV41MlytJXIOUTtWIEZb/view?usp=sharing)<br>
 A video of me using envelopes to modulate oscillator frequency and using envelopes to make a pseudo side-chain like effects with amplitude modulation using the "multiply" modules. The envelopes are triggered with my sequencer part of the program
 
-## may 3 2023
-[video](https://drive.google.com/file/d/1wkSLUGl0m8ed6yLyF03O8Fa89_jAOtF_/view?usp=sharing)
+## may 7 2023
+[video](https://drive.google.com/file/d/1GwE2ucmL4lEjmjJyqHMnyrOgT84JdDS5/view?usp=sharing)<br>
+an example using vst3 module. im using a free vst called [surge](https://surge-synthesizer.github.io/). Im looping some MIDI notes using surge xt for synth leads and drums. I also have a LFO connected to a filter that is synced with the BPM. The surgext vst path is hardcoded at the moment.
+
+## may 12 2023
+[video](https://drive.google.com/file/d/1wkSLUGl0m8ed6yLyF03O8Fa89_jAOtF_/view?usp=sharing)<br>
 simple fm, white noise LFOs, distortion, mixer routing patch<br>
 this was played at emct exhibition<br>
+
+
 
 ## aug 1 2023
 [video link](https://drive.google.com/file/d/1oisWz5ofnxOgqD0MoJf3Gt2fYfQPJ8qx/view?usp=sharing)<br>
