@@ -55,9 +55,9 @@ gui callbacks and drawing are all handled in this function<br>
 Piano roll sequencer with patcher module. playback at this time doesnt work correctly<br>
 
 ## feb 13 2023
-hardcoding patches patch for debugging sequencer playback so I doesnt need to be created each time
+hardcoding patches patch for debugging sequencer playback so I doesnt need to be created each time<br>
 
-`xmodule* midi_seq = module_midi_sequencer__create(graph);``<br>
+`xmodule* midi_seq = module_midi_sequencer__create(graph);`<br>
 `graph.xmodules.push_back( midi_seq );`<br>
 
 `xmodule* vst3_inst = module_vst3_instrument__create(graph);`<br>
