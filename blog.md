@@ -67,6 +67,10 @@ hardcoding patches patch for debugging sequencer playback so I doesnt need to be
 `link_module(1, 2, &graph); // midi seq to vst`<br>
 `link_module(3, 0, &graph); // vst to output`<br>
 
+## march 28 2023
+[video](https://drive.google.com/file/d/1Z6JYa_fE014-F3FcHxiotxu9i91AyWeJ/view?usp=sharing)<br>
+vowel like sounding fm patch. i think its fm + ring modulation
+
 ## july 28 2023
 [video link](https://drive.google.com/file/d/1w7B8os2IUuYMqV41MlytJXIOUTtWIEZb/view?usp=sharing)<br>
 A video of me using envelopes to modulate oscillator frequency and using envelopes to make a pseudo side-chain like effects with amplitude modulation using the "multiply" modules. The envelopes are triggered with my sequencer part of the program
