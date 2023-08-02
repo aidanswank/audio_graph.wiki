@@ -31,14 +31,14 @@ testing signal graph with filter from [this video](https://www.youtube.com/watch
 [commit](https://github.com/aidanswank/audio_graph/commit/415505be5c5cc4207e90eaa015a18cc53916fa76)
 
 ## jan 12 2023
-created `std::map<int,int>` that connect the gui pins ids to the audio engine ids
+created `std::map<int,int>` that connect the gui pins ids to the audio engine ids<br>
 [commit](https://github.com/aidanswank/audio_graph/commit/e7bf7aecf8b8944f7121f436c9592e297472bb71)
 
 ## jan 17 2023
-inside the audio callback other modules can be accessed through the slot index
+inside the audio callback other modules can be accessed through the slot index<br>
 `if(input_ids[ slot ]) {`
-`xmodule* m = (xmodule*)graph.xmodules[ input_ids[ slot ]`
-`}`
+`xmodule* m = (xmodule*)graph.xmodules[ input_ids[ slot ]``
+`}`<br>
 [commit](https://github.com/aidanswank/audio_graph/commit/311e94ff1cb21790acffd37a2b36c27a39a53bcc)
 
 ### july 28 2023
