@@ -1,6 +1,20 @@
+## aug 31 2022
+modifed [color node editor](https://github.com/Nelarius/imnodes/blob/master/example/color_node_editor.cpp) to allow audio. all previous "nodes" were broken.<br><br>
+
+current modules
+- white noise generator<br>
+- output with gain knob<br>
+[commit](https://github.com/aidanswank/node_editor/commit/e6c1dfa96efeedb8814cdf890b1a0ef2a95903fd)
+
+## dec 12 2022
+trying to refactor so i dont have to hardcode every module, no switch statements<br>
+- modifed "test osc" and "output" module to work with "uinodes2" instead of the previous huge union struct "UiNodes"<br>
+- seperated audio_evaluate into different file, node editor file is getting way to big<br>
+[commit](https://github.com/aidanswank/node_editor/commit/c6a8fac9983cf1efdf925155990bb96a00de639d)
+
 ## jan 1 2023
 [commit](https://github.com/aidanswank/audio_graph/commit/0fc286995b24a3a1b1a6a3d45793eae01e6be8f1)<br>
-first basic structure of my application, this is just a test to print out the dfs traversal order. modules are represented by simple structs
+first basic structure of my application, this is just a test to print out the dfs traversal order. modules are represented by simple structs. This addresses the problem I was getting with the previous repo, in which the post order that the DFS was returning didnt work for sharing midi queues of data between multiple plugins.
 
 ## jan 2 2023
 adding vst3 modules. i used a fork of easyvst that i made that adds mac os support with this function that bridges mac native windows with sdl2<br>
